@@ -1,0 +1,82 @@
+.gallery {
+  padding: 2rem 1rem;
+  background-color: #fffaf7;
+  color: #5a3e36;
+  text-align: center;
+}
+
+.gallery h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  font-family: 'Pacifico', cursive;
+}
+
+.cake-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.cake-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.cake-card:hover {
+  transform: scale(1.03);
+}
+
+.cake-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.cake-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.cake-card p {
+  font-size: 1rem;
+  color: #6b4c3b;
+}
+
+.whatsapp-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 1rem;
+  padding: 0.6rem 1rem;
+  background-color: #25d366;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.whatsapp-button:hover {
+  background-color: #1ebe5d;
+}
+
+@media (max-width: 360px) {
+  .cake-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .cake-card p {
+    font-size: 0.9rem;
+  }
+
+  .whatsapp-button {
+    font-size: 0.9rem;
+    padding: 0.5rem 0.8rem;
+  }
+}

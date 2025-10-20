@@ -1,0 +1,23 @@
+.link-button {
+  display: block;
+  margin: 1rem auto;
+  padding: 1rem 2rem;
+  background-color: #e07517;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 300px;
+  transition: background-color 0.3s;
+  font-size: 1rem;
+}
+
+.link-button:hover {
+  background-color: #c95609e1;
+}
+
+.icon{
+    margin-right: 8px;
+    vertical-align: middle;
+    font-size: 1.2rem;
+}

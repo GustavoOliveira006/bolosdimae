@@ -1,0 +1,17 @@
+.hours {
+  padding: 2rem 1rem;
+  background-color: #e2c7b6;
+  color: #333;
+  text-align: center;
+}
+
+.hours h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.hours p {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
